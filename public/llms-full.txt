@@ -2,13 +2,13 @@
 
 Smash Padel Club is a vibrant padel sports facility located in Rishon LeZion, at Ben Gurion Boulevard 45. The club boasts three impressive padel courts, a stellar team, and racket rentals for players of all levels. With a perfect 5-star rating, the club radiates energy, passion for the sport, and a welcoming community atmosphere. The brand has a dynamic, sporty vibe with a cool, modern edge.
 
-Source: https://smash-padel-club-17ccd013.zappy5.app
+Source: https://example.com
 
 ---
 
 ## ספורט ופנאי בקצב שלך — SMASH PADEL CLUB
 
-URL: https://smash-padel-club-17ccd013.zappy5.app
+URL: https://example.com
 Description: מועדון הספורט והפנאי השוקק בלב ראשון לציון מחכה לך עם מגרשי פאדל מעולים, השכרת מחבטים ואווירה קהילתית ממכרת. בוא להתאמן, לנצח ולהרגיש את האנרגיה — הצעד הראשון שלך למגרש מתחיל כאן.
 
 ספורט ופנאי בקצב שלך — SMASH PADEL CLUB
@@ -496,7 +496,7 @@ Description: מועדון הספורט והפנאי השוקק בלב ראשון
 
 ## שלושה מגרשים שיכניסו אותך לכושר — SMASH PADEL CLUB
 
-URL: https://smash-padel-club-17ccd013.zappy5.app/courts
+URL: https://example.com/courts
 Description: שלושה מגרשי פאדל מרהיבים ברמה הגבוהה ביותר מחכים לך ברחוב בן גוריון 45. בין אם אתה שחקן מתחיל או מקצוען, תמצא כאן דוגמאות לספורט פנאי במיטבן — הזמן משחק וקח את החוויה צעד קדימה.
 
 שלושה מגרשים שיכניסו אותך לכושר — SMASH PADEL CLUB
@@ -828,7 +828,7 @@ Description: שלושה מגרשי פאדל מרהיבים ברמה הגבוהה
 
 ## הצוות שידליק לך את התשוקה לספורט — SMASH PADEL CLUB
 
-URL: https://smash-padel-club-17ccd013.zappy5.app/about
+URL: https://example.com/about
 Description: ב-SMASH PADEL CLUB בנינו קהילה ספורטיבית עם נשמה, צוות מהשורה הראשונה ואהבה אמיתית למשחק. גלה מי עומד מאחורי מרכז הספורט והנופש שכבש את ראשון לציון — סיפור ששווה להכיר.
 
 הצוות שידליק לך את התשוקה לספורט — SMASH PADEL CLUB
@@ -1128,7 +1128,7 @@ Smash פדל קלאב נולד מתוך אהבה אמיתית לספורט הפ�
 
 ## תפוס מקום, דבר איתנו עוד היום — SMASH PADEL CLUB
 
-URL: https://smash-padel-club-17ccd013.zappy5.app/contact
+URL: https://example.com/contact
 Description: רוצה להזמין מגרש, לשכור מחבט או סתם לשאול על דוגמאות לספורט פנאי? צור קשר עם SMASH PADEL CLUB בבן גוריון 45, ראשון לציון — אנחנו זמינים לכל שאלה ומחכים לשמוע ממך.
 
 תפוס מקום, דבר איתנו עוד היום — SMASH PADEL CLUB
@@ -1411,7 +1411,7 @@ Description: רוצה להזמין מגרש, לשכור מחבט או סתם ל�
 
 ## מדיניות פרטיות
 
-URL: https://smash-padel-club-17ccd013.zappy5.app/privacy
+URL: https://example.com/privacy
 Description: מדיניות הפרטיות שלנו - כיצד אנו אוספים, משתמשים ומגנים על המידע שלכם
 
 מדיניות פרטיות
@@ -1675,7 +1675,7 @@ SMASH PADEL CLUB ("החברה", "אנו", "שלנו") מחויבת להגן על
 
 ## הצהרת נגישות
 
-URL: https://smash-padel-club-17ccd013.zappy5.app/accessibility
+URL: https://example.com/accessibility
 Description: הצהרת הנגישות שלנו - מחויבותנו לנגישות דיגיטלית
 
 הצהרת נגישות
@@ -1948,7 +1948,7 @@ SMASH PADEL CLUB מחויבת להנגיש את השירותים לכלל הצי
 
 ## תנאי שימוש
 
-URL: https://smash-padel-club-17ccd013.zappy5.app/terms
+URL: https://example.com/terms
 Description: תנאי השימוש באתר - הזכויות והחובות של המשתמשים
 
 תנאי שימוש
@@ -2240,7 +2240,7 @@ SMASH PADEL CLUB מספקת Sports & Recreation דרך האתר. השירותי�
 
 ## תודה רבה - פנייתך התקבלה
 
-URL: https://smash-padel-club-17ccd013.zappy5.app/thank-you
+URL: https://example.com/thank-you
 Description: תודה רבה על פנייתך אל מרכז ספורט ופנאי שלנו. קיבלנו את ההודעה ונחזור אליך בהקדם האפשרי.
 
 תודה רבה - פנייתך התקבלה
