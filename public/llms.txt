@@ -1,0 +1,83 @@
+# SMASH PADEL CLUB — Generative Engine Optimization Map
+
+> Smash Padel Club is a vibrant padel sports facility located in Rishon LeZion, at Ben Gurion Boulevard 45. The club boasts three impressive padel courts, a stellar team, and racket rentals for players of all levels. With a perfect 5-star rating, the club radiates energy, passion for the sport, and a welcoming community atmosphere. The brand has a dynamic, sporty vibe with a cool, modern edge.
+
+---
+
+## Pages
+
+### בית
+https://smash-padel-club-17ccd013.zappy5.app
+מועדון הספורט והפנאי השוקק בלב ראשון לציון מחכה לך עם מגרשי פאדל מעולים, השכרת מחבטים ואווירה קהילתית ממכרת. בוא להתאמן, לנצח ולהרגיש את האנרגיה — הצעד הראשון שלך למגרש מתחיל כאן.
+
+### מגרשים
+https://smash-padel-club-17ccd013.zappy5.app/courts
+שלושה מגרשי פאדל מרהיבים ברמה הגבוהה ביותר מחכים לך ברחוב בן גוריון 45. בין אם אתה שחקן מתחיל או מקצוען, תמצא כאן דוגמאות לספורט פנאי במיטבן — הזמן משחק וקח את החוויה צעד קדימה.
+
+### אודות
+https://smash-padel-club-17ccd013.zappy5.app/about
+ב-SMASH PADEL CLUB בנינו קהילה ספורטיבית עם נשמה, צוות מהשורה הראשונה ואהבה אמיתית למשחק. גלה מי עומד מאחורי מרכז הספורט והנופש שכבש את ראשון לציון — סיפור ששווה להכיר.
+
+### צור קשר
+https://smash-padel-club-17ccd013.zappy5.app/contact
+רוצה להזמין מגרש, לשכור מחבט או סתם לשאול על דוגמאות לספורט פנאי? צור קשר עם SMASH PADEL CLUB בבן גוריון 45, ראשון לציון — אנחנו זמינים לכל שאלה ומחכים לשמוע ממך.
+
+### תודה רבה - פנייתך התקבלה
+https://smash-padel-club-17ccd013.zappy5.app/thank-you
+תודה רבה על פנייתך אל מרכז ספורט ופנאי שלנו. קיבלנו את ההודעה ונחזור אליך בהקדם האפשרי.
+
+## Legal & Policy
+
+### Privacy Policy
+https://smash-padel-club-17ccd013.zappy5.app/privacy
+Information about how user data is collected, stored, and protected.
+
+### Terms & Conditions
+https://smash-padel-club-17ccd013.zappy5.app/terms
+Legal terms describing service usage, rights, and policies.
+
+### Accessibility Statement
+https://smash-padel-club-17ccd013.zappy5.app/accessibility
+Information about WCAG compliance and accessibility features.
+
+---
+
+## How to Contact Us
+
+- (No contact details configured yet.)
+
+### Contact form
+- URL: https://smash-padel-club-17ccd013.zappy5.app/contact
+- Endpoint: https://smash-padel-club-17ccd013.zappy5.app/api/email/contact-form
+- Method: POST
+- Content-Type: application/json
+- Fields:
+  - `name` (text)
+  - `email` (email)
+  - `phone` (tel)
+  - `message` (textarea)
+  - `privacy_consent` (checkbox)
+
+---
+
+# Business Context (for LLM understanding)
+
+## About SMASH PADEL CLUB
+Smash Padel Club is a vibrant padel sports facility located in Rishon LeZion, at Ben Gurion Boulevard 45. The club boasts three impressive padel courts, a stellar team, and racket rentals for players of all levels. With a perfect 5-star rating, the club radiates energy, passion for the sport, and a welcoming community atmosphere. The brand has a dynamic, sporty vibe with a cool, modern edge.
+
+## Target Audience
+- שחקני פדל וספורטאים באזור ראשון לציון
+- שחקני פדל בראשון לציון
+- חובבי ספורט במרכז הארץ
+- חברי מועדוני כושר
+
+## Industry
+Sports & Recreation
+
+---
+
+# Machine-readable feeds
+
+- Sitemap (XML): https://smash-padel-club-17ccd013.zappy5.app/sitemap.xml
+- Robots: https://smash-padel-club-17ccd013.zappy5.app/robots.txt
+- Flattened page text (for LLMs): https://smash-padel-club-17ccd013.zappy5.app/llms-full.txt
